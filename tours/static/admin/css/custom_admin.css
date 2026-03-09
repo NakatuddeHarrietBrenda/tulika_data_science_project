@@ -1,0 +1,38 @@
+/* Tulika Theme Color */
+
+:root {
+    --primary: #6B7A2E;
+    --secondary: #8B9A47;
+    --accent: #4E5F1F;
+}
+
+/* Top bar */
+#header {
+    background: #6B7A2E !important;
+}
+
+/* Sidebar */
+.module caption {
+    background: #6B7A2E !important;
+}
+
+/* Buttons */
+.button, input[type=submit], input[type=button], .submit-row input {
+    background-color: #6B7A2E !important;
+    border-color: #4E5F1F !important;
+}
+
+/* Hover buttons */
+.button:hover {
+    background-color: #4E5F1F !important;
+}
+
+/* Links */
+a:link, a:visited {
+    color: #6B7A2E;
+}
+
+/* Selected menu */
+div.breadcrumbs {
+    background: #8B9A47;
+}
