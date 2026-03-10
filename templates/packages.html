@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>All Tour Packages</h2>
+
+<div class="card">
+    {% if packages %}
+    <table style="width:100%; border-collapse: collapse;">
+        <thead>
+            <tr style="background:#1e4620; color:white;">
+                <th style="padding:10px; text-align:left;">Name</th>
+                <th style="padding:10px; text-align:left;">Destination</th>
+                <th style="padding:10px; text-align:left;">Price</th>
+                <th style="padding:10px; text-align:left;">Duration (days)</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for package in packages %}
+            <tr style="border-bottom:1px solid #ccc;">
+                <td style="padding:8px;">{{ package.name }}</td>
+                <td style="padding:8px;">{{ package.destination }}</td>
+                <td style="padding:8px;">${{ package.price }}</td>
+                <td style="padding:8px;">{{ package.duration_days }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    {% else %}
+    <p>No packages found.</p>
+    {% endif %}
+</div>
+{% endblock %}

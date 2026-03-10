@@ -19,9 +19,9 @@ class PaymentInline(admin.StackedInline):
 
 @admin.register(Booking)
 class BookingAdmin(admin.ModelAdmin):
-    list_display = ('user', 'package', 'number_of_people', 'total_price', 'status', 'booking_date')
+    list_display = ('customer', 'package', 'number_of_people', 'total_price', 'status', 'booking_date')
     list_filter = ('status', 'booking_date')
-    search_fields = ('user__username', 'package__name')
+    search_fields = ('customer__username', 'package__name') 
     ordering = ('-booking_date',)
     inlines = [PaymentInline]
 
@@ -42,6 +42,6 @@ def changelist_view(self, request, extra_context=None):
 
 @admin.register(Review)
 class ReviewAdmin(admin.ModelAdmin):
-    list_display = ('user', 'package', 'rating', 'created_at')
-    list_filter = ('rating', 'created_at')
-    search_fields = ('user__username', 'package__name')
+    list_display = ('customer', 'package', 'rating', 'review_date')
+    list_filter = ('rating', 'review_date')
+    search_fields = ('customer__username', 'package__name')

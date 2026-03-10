@@ -55,7 +55,8 @@ MIDDLEWARE = [
 
 ROOT_URLCONF = 'tulika_project.urls'
 
-AUTH_USER_MODEL = 'accounts.User'
+# AUTH_USER_MODEL = 'accounts.User'
+AUTH_USER_MODEL = 'tours.Customer'
 
 TEMPLATES = [
     {

@@ -1,0 +1,64 @@
+/* Background */
+body{
+    background-color: #2f5d2f;
+    font-family: Arial, sans-serif;
+}
+
+/* Top dashboard header */
+.header{
+    background-color: #1e4620;
+    color: white;
+    padding: 15px;
+}
+
+/* Dashboard cards */
+.card{
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 10px;
+}
+
+/* Buttons */
+.btn-main{
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+}
+
+/* Sidebar for staff */
+.sidebar{
+    width:220px;
+    height:100vh;
+    background:#1e4620;
+    position:fixed;
+    color:white;
+    padding:20px;
+}
+
+.sidebar a{
+    display:block;
+    color:white;
+    padding:10px;
+    text-decoration:none;
+}
+
+.sidebar a:hover{
+    background:#4CAF50;
+}
+
+/* Main content */
+.main{
+    margin-left:240px; /* space for sidebar */
+    padding:20px;
+}
+
+/* Cards */
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:20px;
+}

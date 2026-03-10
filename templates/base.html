@@ -1,0 +1,206 @@
+{% load static %}
+
+<link rel="stylesheet" href="{% static 'css/styles.css' %}">
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Tulika Dashboard</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+    background:#f4f6f9;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+    width:250px;
+    height:100vh;
+    background:linear-gradient(180deg,#334543,#3E5F2D);
+    position:fixed;
+    left:0;
+    top:0;
+    padding-top:30px;
+    box-shadow:3px 0 10px rgba(0,0,0,0.1);
+}
+
+
+/* LOGO */
+
+.logo{
+    text-align:center;
+    color:white;
+    font-size:20px;
+    font-weight:600;
+    margin-bottom:40px;
+}
+
+/* NAV LINKS */
+
+.sidebar a{
+    display:flex;
+    align-items:center;
+    padding:14px 25px;
+    color:white;
+    text-decoration:none;
+    font-size:15px;
+    transition:0.3s;
+}
+
+/* ICON */
+
+.sidebar a span{
+    margin-right:12px;
+    font-size:18px;
+}
+
+/* HOVER */
+
+.sidebar a:hover{
+    background:rgba(255,255,255,0.15);
+    padding-left:30px;
+}
+
+/* ACTIVE LINK */
+
+.sidebar a.active{
+    background:rgba(255,255,255,0.2);
+    border-left:4px solid white;
+}
+
+/* MAIN CONTENT */
+
+.content{
+    margin-left:250px;
+    padding:35px;
+}
+
+/* DASHBOARD TITLE */
+
+.page-title{
+    font-size:26px;
+    font-weight:600;
+    margin-bottom:25px;
+}
+
+/* CARDS */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 3px 12px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h3{
+    font-size:16px;
+    margin-bottom:10px;
+    color:#666;
+}
+
+.card p{
+    font-size:22px;
+    font-weight:600;
+    color:#2F4F1E;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+<div class="logo">
+🌿 Tulika Tours
+</div>
+
+<a href="{% url 'dashboard' %}" class="active">
+<span>📊</span> Dashboard
+</a>
+
+<a href="{% url 'packages' %}">
+<span>🧳</span> Packages
+</a> 
+
+<a href="{% url 'bookings' %}">
+<span>📅</span> Bookings
+</a>
+
+<a href="{% url 'customers' %}">
+<span>👥</span> Customers
+</a>
+
+<a href="{% url 'reviews' %}">
+<span>⭐</span> Reviews
+</a>
+
+</div>
+
+
+
+<!-- MAIN CONTENT -->
+
+<div class="content">
+
+{% block content %}
+
+<div class="page-title">
+Dashboard
+</div>
+
+<div class="cards">
+
+<div class="card">
+<h3>Total Packages</h3>
+<p>24</p>
+</div>
+
+<div class="card">
+<h3>Total Bookings</h3>
+<p>138</p>
+</div>
+
+<div class="card">
+<h3>Total Customers</h3>
+<p>92</p>
+</div>
+
+<div class="card">
+<h3>Reviews</h3>
+<p>47</p>
+</div>
+
+</div>
+
+{% endblock %}
+
+</div>
+
+</body>
+</html>
