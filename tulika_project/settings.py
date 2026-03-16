@@ -31,10 +31,10 @@ ALLOWED_HOSTS = []
 # Application definition
 
 INSTALLED_APPS = [
-    
-    'rest_framework',
+    'jazzmin',
+     'rest_framework',
     'accounts',
-    'tours',
+     'tours',
     'django.contrib.admin',
     'django.contrib.auth',
     'django.contrib.contenttypes',
@@ -56,7 +56,7 @@ MIDDLEWARE = [
 ROOT_URLCONF = 'tulika_project.urls'
 
 # AUTH_USER_MODEL = 'accounts.User'
-AUTH_USER_MODEL = 'tours.Customer'
+AUTH_USER_MODEL = 'accounts.User'
 
 TEMPLATES = [
     {

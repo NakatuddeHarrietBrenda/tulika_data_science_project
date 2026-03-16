@@ -10,8 +10,18 @@ class UserAdmin(BaseUserAdmin):
     search_fields = ('username', 'email')
     ordering = ('-date_joined',)
 
+    class Media:
+        css = {
+            'all': ('css/custom_admin.css',)
+        }
 
 @admin.register(CustomerProfile)
 class CustomerProfileAdmin(admin.ModelAdmin):
     list_display = ('user', 'date_of_birth')
     search_fields = ('user__username',)
+
+    class Media:
+        css = {
+            'all': ('css/custom_admin.css',)
+        }
+

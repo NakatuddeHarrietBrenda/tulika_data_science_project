@@ -1,0 +1,54 @@
+/* admin css */
+
+:root {
+    --primary: #3E5F2D;
+    --secondary: #5C7A46;
+    --accent: #3E5F2D;
+}
+
+#header {
+    background: #3E5F2D !important;
+}
+
+.module h2 {
+    background: #5C7A46 !important;
+}
+
+
+
+
+/* Top header */
+#header {
+    background-color: #3E5F2D !important;
+}
+
+/* Branding text */
+#site-name a {
+    color: white !important;
+}
+
+/* Sidebar / module headers */
+.module h2, .module caption {
+    background-color: #5c7a46 !important;
+    color: white !important;
+}
+
+/* Buttons */
+.button, input[type=submit], input[type=button], .submit-row input {
+    background-color: #3E5F2D !important;
+    border: none;
+}
+
+.button:hover {
+    background-color: #5c7a46 !important;
+}
+
+/* Links */
+a:link, a:visited {
+    color: #3E5F2D;
+}
+
+/* Selected row highlight */
+.row1:hover, .row2:hover {
+    background-color: #e8f3e3;
+}
