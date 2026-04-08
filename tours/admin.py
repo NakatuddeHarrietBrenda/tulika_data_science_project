@@ -45,3 +45,25 @@ class ReviewAdmin(admin.ModelAdmin):
     list_display = ('customer', 'package', 'rating', 'review_date')
     list_filter = ('rating', 'review_date')
     search_fields = ('customer__username', 'package__name')
+
+
+# class AnalyticsAdmin(admin.ModelAdmin):
+#     change_list_template = 'admin/analytics_dashboard.html'
+    
+#     def get_urls(self):
+#         urls = super().get_urls()
+#         my_urls = [
+#             path('dashboard/', self.admin_site.admin_view(self.analytics_view))
+#         ]
+#         return my_urls + urls
+
+#     def analytics_view(self, request):
+#         # Compute analytics here using pandas, numpy, etc.
+#         total_bookings = Booking.objects.count()
+#         total_customers = User.objects.filter(user_type='customer').count()
+#         context = dict(
+#             self.admin_site.each_context(request),
+#             total_bookings=total_bookings,
+#             total_customers=total_customers,
+#         )
+#         return TemplateResponse(request, "admin/analytics_dashboard.html", context)

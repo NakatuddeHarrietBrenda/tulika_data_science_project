@@ -76,7 +76,10 @@ TEMPLATES = [
 
 WSGI_APPLICATION = 'tulika_project.wsgi.application'
 
-
+JAZZMIN_SETTING = {
+    "site_logo": "tour_images/tulika_logo.png"
+    "login_logo" "tour_images/tulika_logo.png"
+}
 # Database
 # https://docs.djangoproject.com/en/6.0/ref/settings/#databases
 
